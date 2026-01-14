@@ -11,5 +11,5 @@ screen.
   - Make sure to copy the token like `ghp_UyAV....` and to paste it to your 
   - This line is added in Lesson 2.
   - This line is added in Lesson 4.
-  - This is the main branch change(Lesson 5)
+  - This is the develop branch change(lesson5)
 memo.
